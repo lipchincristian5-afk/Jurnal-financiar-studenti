@@ -1,0 +1,42 @@
+@startuml
+skinparam backgroundColor white
+skinparam activity {
+  BackgroundColor #EAF2FF
+  BorderColor #496B9A
+  DiamondBackgroundColor #FFE9A6
+  DiamondBorderColor #C9A23F
+  StartColor black
+  EndColor black
+  BarColor #496B9A
+}
+start
+:Student: deschide „Rapoarte”
+și selectează săptămâna;
+:Sistem: verifică autentificarea;
+if (Autentificat?) then (da)
+  :Citește tranzacțiile
+  din săptămâna aleasă;
+  if (Există tranzacții?) then (da)
+    :Decriptează sumele;
+    :Calculează total venituri,
+    total cheltuieli, sold;
+    :Determină top categorii
+    și generează grafice;
+    :Compune și salvează
+    raportul săptămânal;
+    :Student: vizualizează raportul;
+    if (Export?) then (da)
+      :Generează PDF/CSV;
+      :Student descarcă fișierul;
+    else (nu)
+    endif
+  else (nu)
+    :Afișează „Nu există date
+    pentru această săptămână”;
+  endif
+else (nu)
+  :Redirecționează
+  la autentificare;
+endif
+stop
+@enduml
