@@ -1,6 +1,6 @@
 # Jurnal financiar pentru studenți
 
-Studiu individual – „Planificarea creării aplicației” (Varianta 9).
+Studiu individual – „Planificarea creării aplicației”.
 Centrul de Excelență în Informatică și Tehnologii Informaționale (CEITI)
 
 Aplicația ajută studenții să țină evidența veniturilor și cheltuielilor, să vadă fluxul de bani în grafice și să primească un raport săptămânal.
